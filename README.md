@@ -2,18 +2,23 @@
 - Я Бибизянов, Strong-Junior
 - Я достаточно долго пишу на плюсах, пайтоне. 
 - Нет, Я не вайбкодер.
+
 ## На чем я пишу?
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </p>
-## Мой Телеграмм
+
+## Контакты
 <p align="left">
   <a href="https://t.me/ob1zyan">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 </p>
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bibizyanov&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-</a>
+## Статистика GitHub
+<p align="left">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bibizyanov&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  </a>
+</p>
