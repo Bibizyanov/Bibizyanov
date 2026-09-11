@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hello, Привет!
+- Я Бибизянов, Strong-Junior
+- Я достаточно долго пишу на плюсах, пайтоне. 
+- Нет, Я не вайбкодер.
+## На чем я пишу?
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+</p>
+## Мой Телеграмм
+<p align="left">
+  <a href="https://t.me/ob1zyan">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+</p>
 
-<!--
-**Bibizyanov/Bibizyanov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bibizyanov&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+</a>
