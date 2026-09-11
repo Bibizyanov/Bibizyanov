@@ -1,12 +1,13 @@
 ## Hello, Привет!
 - Я Бибизянов, Strong-Junior
-- Я достаточно долго пишу на плюсах, пайтоне. 
+- Я достаточно долго пишу на плюсах, пайтоне. Умею работать с Firebase, Cloudflare.
 - Нет, Я не вайбкодер.
 
 ## На чем я пишу?
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
 </p>
 
 ## Контакты
@@ -18,7 +19,5 @@
 
 ## Статистика GitHub
 <p align="left">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bibizyanov&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bibizyanov&theme=radical" />
 </p>
