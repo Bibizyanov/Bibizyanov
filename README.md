@@ -3,7 +3,7 @@
 - Я достаточно долго пишу на плюсах, пайтоне. Умею работать с Firebase, Cloudflare.
 - Нет, Я не вайбкодер.
 
-## На чем я пишу?
+## На чем я пишу и с чем работаю?
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
