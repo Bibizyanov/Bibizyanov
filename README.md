@@ -1,8 +1,8 @@
 <div align="center">
 
-# Бибизянов
+# Бибизянов \ Bibizyanov
 
-Пишу на плюсах и питоне, работаю с Firebase и Cloudflare.
+Hi! I Bibizyanov, an Reverse-Engineer also know as Software-Engineer. Im working with many project different types. My stack is Python, C++, Cloudflare for hosting and Firebase as db.
 
 <img src="assets/cplusplus.svg" alt="C++" /> <img src="assets/python.svg" alt="Python" /> <img src="assets/firebase.svg" alt="Firebase" /> <img src="assets/cloudflare.svg" alt="Cloudflare" />
 
